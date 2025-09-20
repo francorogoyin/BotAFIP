@@ -1,0 +1,35 @@
+{
+    "Licencia": {
+        "Clave_Licencia": "XXXX-XXXX-XXXX-XXXX",
+        "Fecha_Compra": "2025-01-15",
+        "Fecha_Vencimiento": "2025-02-15",
+        "Version": "1.0.0",
+        "Estado": "Activo",
+        "Condicion": "Gratis"
+    },
+    "Datos_Usuario": {
+        "ID": 12345,
+        "Informacion_Personal": {
+            "Nombre": "Carolina Marquez",
+            "Cuit": "20123456789",
+            "Correo_Electronico": "carolina8101924@gmail.com",
+            "Numero_Telefono": "+54 11 3939-5507",
+            "Direccion": {
+                "Calle": "Sucre",
+                "Numero": "381",
+                "Piso": null,
+                "Departamento": null,
+                "Codigo_Postal": "1635",
+                "Ciudad": "Presidente Derqui",
+                "Provincia": "Buenos Aires"
+            }
+        },
+        "Suscripcion": {
+            "Estado": "Inactive",
+            "Fecha_Inicio": null,
+            "Fecha_Fin": null,
+            "Id_Suscripcion": null
+        },
+        "Historial_Pagos": []
+    }
+}

@@ -1,0 +1,54 @@
+{
+    "Ruta_Archivo": "C:/Users/tomas/Documents/Programación/Github/Patricionog/BotAFIP/Databases/Facturacion.xlsx",
+    
+    "Usuario_AFIP": "27202147025",
+    "Contrasena_AFIP": "123Carolina$",
+
+    "Empresa": "MARQUEZ CAROLINA MARIEL",
+
+    "Punto_Venta": "00002",
+    "Comprobante": null,
+
+    "Dias_Previos": 4,
+    "Ignorar_Dia_Actual": false,
+    "Concepto": "Productos",
+    "Moneda_Extranjera": false,
+    "Pago_En_Misma_Moneda": false,
+    "Tipo_Moneda_Extranjera": null,
+    "Tipo_Cambio": null,
+    "Actividad_Asociada": null,
+    "Referencia": null,
+    
+    "IVA": "Consumidor Final",
+    "Tipo_DNI": null,
+    "Numero_DNI": null,
+    "Apellido_Nombre_Razon_Social": null,
+    "Domicilio_Comercial": null,
+    "Correo_Electronico": null,
+    "Tipo_Pago": [
+        "Contado"
+    ],
+    "Tipo_Debito": null,
+    "Numero_Debito": null,
+    "Tipo_Credito": null,
+    "Numero_Credito": null,
+    "Mas_Un_Comprador": false,
+    "Tipo_Remito": null,
+    "Punto_Venta_Remito": null,
+    "Comprobante_Remito": null,
+    "Fecha_Remito": null,
+
+    "Codigo": null,
+    "Producto": "Rosco",
+    "Cantidad": 1,
+    "Unidad_Medida": null,
+    "Precio_Unitario": null,
+    "Bonificacion_Porcentual": null,
+    "Bonificacion_Monto": null,
+    "Decimales_Precio": null,
+    "Decimales_Cantidad": null,
+    "Tipo_Tributo": null,
+    "Detalle_Tributo": null,
+    "Base_Imponible_Tributo": null,
+    "Alicuota_Tributo": null
+}

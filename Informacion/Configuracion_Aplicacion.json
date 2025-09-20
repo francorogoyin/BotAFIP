@@ -1,0 +1,22 @@
+{
+    "Configuracion_Aplicacion": {
+        "Tema": "Light",
+        "Idioma": "Spanish",
+        "Actualizaciones_Automaticas": true,
+        "Respaldo_Datos": {
+            "Habilitado": true,
+            "Frecuencia": "Daily",
+            "Ruta_Respaldo": "C:/BotAFIP/Backups",
+            "Mantener_Ultimos_N_Respaldos": 7
+        },
+        "Seguridad": {
+            "Bloqueo_Automatico": true,
+            "Bloquear_Despues_De_Minutos": 15,
+            "Requerir_Contrasena_Al_Inicio": true
+        },
+        "Programacion_Inicio": {
+            "Habilitado": true,
+            "Programacion": []
+        }
+    }
+}

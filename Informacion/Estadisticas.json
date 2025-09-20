@@ -1,0 +1,12 @@
+{
+    "Estadisticas_Uso": {
+        "Total_Facturas_Generadas": 145,
+        "Fecha_Ultima_Factura": "2025-01-15T09:45:00",
+        "Total_Horas_Ejecucion": 256,
+        "Fecha_Primer_Uso": "2024-06-01",
+        "Fecha_Ultimo_Uso": "2025-01-15",
+        "Cantidad_Errores": 3
+    },
+    
+    "Ultima_Actualizacion": "2025-01-15T10:30:00"
+}
